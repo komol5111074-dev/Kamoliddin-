@@ -1,0 +1,2 @@
+# Kamoliddin-
+Yaratishni oʻrganish
